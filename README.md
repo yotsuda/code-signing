@@ -4,7 +4,7 @@ Public certificate (`.cer`) used to Authenticode-sign release binaries
 across all yotsuda OSS projects:
 
 - [PowerShell.MCP](https://github.com/yotsuda/PowerShell.MCP)
-- [ripple](https://github.com/yotsuda/ripple)
+- [SplashShell](https://github.com/yotsuda/SplashShell)
 - (others — see project READMEs for which binaries are signed)
 
 The certificate is **self-signed** (not issued by a public CA). The private
